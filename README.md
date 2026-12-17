@@ -74,4 +74,4 @@ El frontend lee su configuración desde `app/.env`. No subas credenciales reales
 
 ## Licencia
 
-Todos los derechos reservados.
+Distribuido bajo la licencia MIT. Ver [LICENSE](./LICENSE).
